@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARES Travel – Путешествия мечты</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+</head>
+<body class="font-sans">
+  <!-- Шапка -->
+  <header class="bg-white shadow sticky top-0 z-50">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <div class="text-2xl font-bold text-blue-600">ARES Travel</div>
+      <nav class="space-x-6 hidden md:block">
+        <a href="#tours" class="hover:text-blue-600">Актуальные туры</a>
+        <a href="#deals" class="hover:text-blue-600">Акции</a>
+        <a href="#reviews" class="hover:text-blue-600">Отзывы</a>
+        <a href="#about" class="hover:text-blue-600">О компании</a>
+        <a href="#contacts" class="hover:text-blue-600">Контакты</a>
+      </nav>
+      <a href="#tours" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Подобрать тур</a>
+    </div>
+  </header>
+
+  <!-- Герой -->
+  <section
+    class="bg-cover bg-center h-screen flex flex-col justify-center items-center text-white"
+    style="background-image:url('https://source.unsplash.com/1600x900/?beach,travel');"
+  >
+    <h1 class="text-5xl font-bold mb-4">Путешествия мечты с ARES Travel</h1>
+    <p class="text-xl mb-6">Актуальные туры и акции в 2025 году</p>
+    <div class="space-x-4">
+      <a href="#tours" class="bg-blue-600 px-6 py-3 rounded hover:bg-blue-700">Смотреть туры</a>
+      <a href="#contacts" class="bg-white text-blue-600 px-6 py-3 rounded hover:bg-gray-200">Получить консультацию</a>
+    </div>
+  </section>
+
+  <!-- Актуальные туры -->
+  <section id="tours" class="py-12 bg-gray-50">
+    <div class="container mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-8">Актуальные туры</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Карточка тура -->
+        <div class="bg-white shadow rounded overflow-hidden">
+          <img src="https://source.unsplash.com/600x400/?antalya" alt="Анталия" class="w-full h-48 object-cover" />
+          <div class="p-4">
+            <h3 class="text-xl font-semibold">Анталия – 7 ночей, всё включено</h3>
+            <p class="text-gray-600">15–22 сентября 2025</p>
+            <p class="text-blue-600 font-bold mt-2">от 82 000 ₽ / на двоих</p>
+            <p class="text-sm mt-2">Отель 5★, первая линия, собственный пляж. Перелёт и трансфер включены.</p>
+            <a href="#" class="mt-4 inline-block bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Подробнее</a>
+          </div>
+        </div>
+        <!-- Ещё карточки -->
+        <div class="bg-white shadow rounded overflow-hidden">
+          <img src="https://source.unsplash.com/600x400/?bali" alt="Бали" class="w-full h-48 object-cover" />
+          <div class="p-4">
+            <h3 class="text-xl font-semibold">Бали – 10 ночей</h3>
+            <p class="text-gray-600">5–15 октября 2025</p>
+            <p class="text-blue-600 font-bold mt-2">от 145 000 ₽ / на двоих</p>
+            <p class="text-sm mt-2">Отель 4★ с бассейном, завтраки включены. Перелёт и трансфер включены.</p>
+            <a href="#" class="mt-4 inline-block bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Подробнее</a>
+          </div>
+        </div>
+        <div class="bg-white shadow rounded overflow-hidden">
+          <img src="https://source.unsplash.com/600x400/?paris" alt="Париж" class="w-full h-48 object-cover" />
+          <div class="p-4">
+            <h3 class="text-xl font-semibold">Париж – 5 ночей</h3>
+            <p class="text-gray-600">20–25 ноября 2025</p>
+            <p class="text-blue-600 font-bold mt-2">от 98 000 ₽ / на двоих</p>
+            <p class="text-sm mt-2">Отель 3★ в центре города, завтраки включены. Перелёт и трансфер включены.</p>
+            <a href="#" class="mt-4 inline-block bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Подробнее</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <footer id="contacts" class="bg-blue-900 text-white py-8">
+    <div class="container mx-auto grid md:grid-cols-3 gap-6">
+      <div>
+        <h4 class="font-bold mb-2">Контакты</h4>
+        <p>📍 Москва, ул. Примерная, 10</p>
+        <p>📞 +7 (999) 123-45-67</p>
+        <p>✉ info@ares-travel.com</p>
+      </div>
+      <div>
+        <h4 class="font-bold mb-2">Часы работы</h4>
+        <p>Пн–Пт: 09:00–19:00</p>
+        <p>Сб: 10:00–16:00</p>
+        <p>Вс: выходной</p>
+      </div>
+      <div>
+        <h4 class="font-bold mb-2">Мы в соцсетях</h4>
+        <p>Instagram | VK | Telegram</p>
+      </div>
+    </div>
+    <p class="text-center text-sm mt-6">© 2025 ARES Travel. Все права защищены.</p>
+  </footer>
+</body>
+</html>
